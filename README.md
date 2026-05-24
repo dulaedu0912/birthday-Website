@@ -1,5 +1,9 @@
 # 🌸 Immersive Floral Birthday Website
 
+
+https://github.com/user-attachments/assets/92b94523-f766-45f2-bdcd-9198469543e4
+
+
 An interactive, mobile-optimized birthday website built with React, Vite, Tailwind CSS v4, and Framer Motion. Features a romantic floral theme with animated petals, parallax scrolling, a flower garden, and a love letter section.
 
 ## ✨ Features
